@@ -1,17 +1,24 @@
-ELIMU BASE — FREE WEBSITE FILES
+ELIMU BASE — WEBSITE FILES
 Created by Benson Mogaka
 
-Included:
-- index.html: homepage and layout
-- style.css: responsive mobile-friendly design
-- app.js: subject-specific starter notes, worked examples, challenging questions with revealable answers, subject search and an interactive quiz bubble game.
+CURRENT CONTENT:
+- 12 subjects for Grade 10 and Grade 11.
+- 35 topic lessons with notes, worked examples and practice questions.
+- Suggested answers that learners can reveal after attempting questions.
+- Subject/topic search and grade/subject-group filters.
+- Interactive Quiz Bubble Challenge with score feedback.
+- Responsive layout for phones, tablets and computers.
+
+SUBJECTS:
+Mathematics, English, Kiswahili, Biology, Chemistry, Physics, Geography, History & Citizenship, Computer Studies, Agriculture, Business Studies and Creative Arts.
+
+FILES:
+- index.html: homepage and layout.
+- style.css: responsive design.
+- app.js: subject content, lesson reader, search, filters and quiz logic.
 
 PUBLISHING:
-1. Download this ZIP and extract it using your phone's Files app.
-2. Open https://app.netlify.com/drop and sign in.
-3. Upload the extracted folder that contains index.html, style.css and app.js (or use the ZIP upload option if shown).
-4. For an existing Netlify Drop project, upload the updated folder in its Deploys drop area if available. Confirm the deployment and test the live site.
-5. Keep a copy of the original website ZIP in case you need to restore it.
+Keep index.html, style.css and app.js together in one folder. Publish that folder with GitHub Pages or another static web host such as Netlify.
 
 CONTENT NOTE:
-This is a substantial starter learning library for 10 subjects, with 3 topics per subject and three challenge questions per topic. It is not yet a complete official textbook for every possible Grade 10 and Grade 11 subject. Subject choices and curriculum sequencing may vary; check current KICD guidance and your teachers. Additional chapters can be added over time. Netlify's AI credits are not needed to edit these static files locally.
+This is a starter revision library, not a complete official textbook or a guarantee of full curriculum coverage. Subject sequencing and requirements may change. Learners should compare topics with current KICD guidance and their teachers' instructions. Check worked examples and suggested answers before relying on them for formal assessment.
