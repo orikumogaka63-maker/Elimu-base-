@@ -1,6 +1,30 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09345f"><title>ELIMU BASE</title><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="brand" href="#"><span>📚</span><b>ELIMU BASE<small>Learn • Practise • Excel</small></b></a><input id="search" placeholder="Search subjects or topics…"><button id="home">Home</button></header>
-<main><section class="hero"><div><small>YOUR STUDY LIBRARY</small><h1>Learn more.<br><em>Practise harder.</em></h1><p>Textbook-style notes, worked examples, challenging questions and revision games for Grade 10 and Grade 11.</p><button id="browse">Explore subjects ↓</button> <button id="play">🎯 Quiz Bubble Challenge</button><p class="credit">Created by Benson Mogaka</p></div><div class="art">📘✨</div></section>
-<section id="subjects"><div class="bar"><div><h2>Explore subjects</h2><p>Choose a grade and subject to start learning.</p></div><div><label>Grade <select id="grade"><option value="all">All grades</option><option>10</option><option>11</option></select></label> <label>Group <select id="group"><option value="all">All subjects</option><option>Languages</option><option>Mathematics</option><option>Sciences</option><option>Humanities</option><option>Technology</option><option>Practical</option></select></label></div></div><div id="grid" class="grid"></div></section>
-<section id="reader" class="panel hidden"></section><section id="game" class="panel hidden"><button id="closeGame" class="close">Close ✕</button><small>PLAY • THINK • LEARN</small><h2>Quiz Bubble Challenge</h2><p id="count"></p><h3 id="question"></h3><div id="bubbles" class="bubbles"></div><p id="feedback">Choose the correct answer bubble.</p><button id="next" class="hidden">Next question →</button><p>Score: <b id="score">0</b></p></section>
-<section class="tip"><span>🌱</span><div><h2>Study smart</h2><p>Read the notes, answer questions without looking, then reveal the suggested answers. Confirm syllabus coverage with your teacher and current KICD materials.</p></div></section></main><footer><b>ELIMU BASE</b><span>Created by Benson Mogaka • Student learning library</span><small>Revision resource; verify current curriculum topics with your school.</small></footer><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b32">
+<meta name="description" content="Elimu Base: classroom-style notes, worked examples, revision questions and quizzes for secondary learners.">
+<title>ELIMU BASE | Your Learning Classroom</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="#" aria-label="Elimu Base home"><span class="brand-mark">📚</span><b>ELIMU BASE<small>YOUR LEARNING CLASSROOM</small></b></a>
+<div class="header-tools"><input id="search" type="search" placeholder="Search a subject, topic or keyword…" aria-label="Search learning content"><button id="home" class="quiet">Home</button></div>
+</header>
+<main>
+<section class="hero classroom">
+<div class="hero-copy"><span class="kicker">WELCOME TO YOUR CLASSROOM</span><h1>Learn with purpose.<br><em>Grow with confidence.</em></h1><p>Clear study notes, step-by-step worked examples, practice questions and revision games — all in one learning space.</p><div class="hero-actions"><button id="browse">Enter the classroom ↓</button><button id="play" class="light-button">🎯 Start a quiz</button></div><p class="credit">A learning project created by Benson Mogaka</p></div>
+<div class="board" aria-label="Classroom chalkboard illustration"><div class="board-top">TODAY'S CLASS</div><div class="board-equation">Learn<br>Practise<br><span>Improve!</span></div><div class="board-note">Small steps. Big progress.</div><div class="chalk">✎</div></div>
+</section>
+<section class="welcome-strip"><div><span class="strip-icon">🧑‍🏫</span><div><b>Your study space</b><p>Choose a subject, open a lesson and work through it at your own pace.</p></div></div><div><span class="strip-icon">📖</span><div><b>Study actively</b><p>Try each question before revealing the suggested answer.</p></div></div><div><span class="strip-icon">🏆</span><div><b>Test your knowledge</b><p>Use quizzes to practise recalling what you have learned.</p></div></div></section>
+<section id="subjects" class="subjects-section"><div class="section-heading"><div><span class="kicker dark-kicker">YOUR LEARNING LIBRARY</span><h2>Choose your classroom</h2><p>Browse subjects and find a topic to study today.</p></div><div class="filters"><label>Grade<select id="grade"><option value="all">All available grades</option><option>10</option><option>11</option></select></label><label>Subject group<select id="group"><option value="all">All subjects</option><option>Languages</option><option>Mathematics</option><option>Sciences</option><option>Humanities</option><option>Technology</option><option>Practical</option></select></label></div></div><div class="classroom-label"><span>🗂️</span> SUBJECT DIRECTORY <span class="classroom-rule"></span></div><div id="grid" class="grid"></div></section>
+<section id="reader" class="panel hidden"></section>
+<section id="game" class="panel hidden"><button id="closeGame" class="close">Close ✕</button><span class="kicker dark-kicker">PLAY • THINK • LEARN</span><h2>Quiz Bubble Challenge</h2><p id="count"></p><h3 id="question"></h3><div id="bubbles" class="bubbles"></div><p id="feedback">Choose the correct answer bubble.</p><button id="next" class="hidden">Next question →</button><p class="score-line">Your score: <b id="score">0</b></p></section>
+<section class="teacher-tip"><span>💡</span><div><h2>A good classroom habit</h2><p>Read the lesson, write down key points, attempt the questions without looking, then check your answers. Ask your teacher when a topic is unclear. Always compare your learning with current school and KICD guidance.</p></div></section>
+</main>
+<footer><b>ELIMU BASE</b><span>Created by Benson Mogaka • Independent student learning project</span><small>Learning materials are revision support, not official textbooks. Curriculum coverage is still being developed; confirm topics and answers with your teachers and current KICD materials.</small></footer>
+<script src="app.js"></script>
+</body>
+</html>
