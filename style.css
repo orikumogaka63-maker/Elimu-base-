@@ -37,3 +37,28 @@ footer{background:linear-gradient(120deg,#0b2924,#123b32);border-top:4px solid v
 @media(max-width:900px){.main-nav{gap:12px}}
 @media(max-width:650px){.topbar{gap:7px}.main-nav{order:2;width:100%;justify-content:center;border-top:1px solid var(--line);padding-top:5px}.main-nav a{font-size:.82rem}.header-tools{order:3}.hero{box-shadow:0 14px 34px rgba(12,48,39,.13)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* ELIMU BASE — new midnight / aqua / amber identity */
+:root{--green:#10243f;--green2:#173b5e;--green3:#087f8c;--cream:#f2f6f8;--paper:#fff;--ink:#17283c;--muted:#5d6f80;--gold:#f2b84b;--line:#dce6ed;--blue:#087f8c;--shadow:0 14px 34px rgba(16,36,63,.075)}
+body{background:#f2f6f8;color:#17283c}
+.topbar{background:#fff;border-bottom:1px solid #dce6ed}
+.brand,.welcome-strip b,.card h3,.lesson h3,.lesson h4,.score-line{color:#10243f}
+.hero{background:radial-gradient(circle at 86% 12%,#168a94 0,transparent 35%),linear-gradient(125deg,#0c1d35,#173b5e 65%,#087f8c)}
+.hero h1 em{color:#ffd078}.kicker{color:#ffd078}.dark-kicker{color:#087f8c}
+button{background:#087f8c}button:hover{background:#066a76}
+.hero-actions button{background:#f2b84b;color:#17283c}.hero-actions .light-button{background:#fff;color:#10243f}
+.card:before{background:linear-gradient(90deg,#f2b84b,#0b8f9a)}
+.card .ico{background:#e5f4f5}
+.tag,.guide-points span{background:#e5f4f5;color:#075f69}
+.nav{background:#edf3f7}.nav button.active{background:#dceef0;color:#10243f;box-shadow:inset 3px 0 #087f8c}
+.callout{background:#e9f5f5;border-left-color:#087f8c}.example{background:#fff7e8;border-color:#f1dfb9;border-left-color:#e4a52e}
+.answer{background:#eaf5ef;border-color:#27966a}
+footer{background:#0c1d35;border-top:4px solid #f2b84b}
+.dashboard-wrap,.pathways-section{max-width:1160px;margin:22px auto;padding:24px;background:#fff;border:1px solid #dce6ed;border-radius:20px;box-shadow:0 12px 30px rgba(16,36,63,.055)}
+.dashboard-head{display:flex;justify-content:space-between;align-items:center;gap:16px}.dashboard-head h2,.pathways-section h2{margin:7px 0;color:#10243f}.dashboard-head p,.pathways-section .section-heading p{margin:0;color:#5d6f80}.dashboard-cta{background:#10243f}.dashboard-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:20px}.stat-card{display:flex;align-items:center;gap:13px;padding:16px;background:#f4f8fa;border:1px solid #e0e9ef;border-radius:15px}.stat-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#e1f2f3;font-size:1.35rem}.stat-card small{display:block;color:#627386;font-weight:700}.stat-card strong{display:block;color:#10243f;font-size:1.55rem;margin-top:2px}.progress-track{height:10px;background:#e8eef2;border-radius:30px;overflow:hidden;margin-top:18px}.progress-track span{display:block;width:0;height:100%;background:linear-gradient(90deg,#087f8c,#21b1a6);border-radius:30px;transition:width .35s}.dashboard-footnote{font-size:.78rem;color:#647587;margin:8px 0 0}
+.pathway-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.pathway-card{padding:18px;border:1px solid #dfe8ed;border-radius:16px;background:#f7fafb}.pathway-card>span{font-size:1.8rem}.pathway-card h3{color:#10243f;margin:10px 0 5px}.pathway-card p{color:#5d6f80;font-size:.9rem;line-height:1.55;margin:0}.official-link{display:inline-flex;margin-top:5px;color:#08717b;font-weight:800;text-decoration:none}.official-link:hover{text-decoration:underline}
+button,.main-nav a,.official-link{min-height:42px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e4a52e;outline-offset:3px}
+@media(max-width:900px){.dashboard-wrap,.pathways-section{margin-left:18px;margin-right:18px}}
+@media(max-width:650px){.dashboard-wrap,.pathways-section{margin:16px 12px;padding:17px}.dashboard-head{display:block}.dashboard-cta{width:100%;margin-top:14px}.dashboard-stats{grid-template-columns:1fr}.pathway-grid{grid-template-columns:1fr}.stat-card{padding:13px}}
