@@ -1,24 +1,31 @@
-ELIMU BASE — WEBSITE FILES
+ELIMU BASE — PROJECT GUIDE
 Created by Benson Mogaka
 
-CURRENT CONTENT:
-- 12 subjects for Grade 10 and Grade 11.
-- 35 topic lessons with notes, worked examples and practice questions.
-- Suggested answers that learners can reveal after attempting questions.
-- Subject/topic search and grade/subject-group filters.
-- Interactive Quiz Bubble Challenge with score feedback.
-- Responsive layout for phones, tablets and computers.
+ABOUT
+Elimu Base is an independent digital classroom for secondary learners. It provides revision notes, worked examples, practice questions and quizzes in a mobile-friendly layout.
 
-SUBJECTS:
+LEARNING LIBRARY
+12 subjects for Grades 10 and 11:
 Mathematics, English, Kiswahili, Biology, Chemistry, Physics, Geography, History & Citizenship, Computer Studies, Agriculture, Business Studies and Creative Arts.
 
-FILES:
-- index.html: homepage and layout.
-- style.css: responsive design.
-- app.js: subject content, lesson reader, search, filters and quiz logic.
+FEATURES
+- Search subjects and lesson content.
+- Filter by grade and subject group.
+- Study structured notes and worked examples.
+- Attempt questions before revealing suggested answers.
+- Take an interactive mixed-subject quiz.
+- Mark lessons complete; progress is saved in the current browser on the current device.
+- Print or save lessons.
+- Responsive layout for phones, tablets and computers.
 
-PUBLISHING:
-Keep index.html, style.css and app.js together in one folder. Publish that folder with GitHub Pages or another static web host such as Netlify.
+PROJECT FILES
+- index.html: page structure, navigation and learning interface.
+- style.css: visual design, accessibility states and responsive layout.
+- app.js: learning content, lesson reader, search, progress and quiz logic.
+- README.md and README.txt: project documentation.
 
-CONTENT NOTE:
-This is a starter revision library, not a complete official textbook or a guarantee of full curriculum coverage. Subject sequencing and requirements may change. Learners should compare topics with current KICD guidance and their teachers' instructions. Check worked examples and suggested answers before relying on them for formal assessment.
+PUBLISHING
+Keep index.html, style.css and app.js together in one folder. Publish the folder using GitHub Pages or another static web host.
+
+CONTENT NOTE
+This is an independent revision aid, not an official textbook or complete curriculum. Compare topics with current KICD guidance, school schemes of work and teachers' instructions. Suggested answers should be checked against reliable class materials.
